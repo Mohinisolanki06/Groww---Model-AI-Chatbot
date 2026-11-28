@@ -1,4 +1,4 @@
- # Implementation Guide (phase-wise, for Cursor)
+ i want # Implementation Guide (phase-wise, for Cursor)
 
 **Product:** Groww Mutual Fund FAQ Assistant (class demo)
 **Read first:** `PRD.md` and `architecture.md`. This document turns them into build phases.

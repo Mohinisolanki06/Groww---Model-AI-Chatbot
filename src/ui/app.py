@@ -3,7 +3,14 @@
 from __future__ import annotations
 
 import re
+import sys
 from pathlib import Path
+
+# Streamlit runs this file as a standalone script, so the project root is not
+# necessarily on sys.path. Add it before importing the shared query pipeline.
+_PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if str(_PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(_PROJECT_ROOT))
 
 import streamlit as st
 
@@ -60,10 +67,8 @@ def _render_answer(answer: Answer, root: Path) -> None:
     body = URL_RE.sub("", body)
     body = re.sub(r"\s+", " ", body).strip()
 
+    # The pipeline owns the single vetted citation; never discover links in text.
     link = answer.link
-    if not link:
-        found = URL_RE.findall(answer.text)
-        link = found[0].rstrip(".,;:") if found else None
 
     st.subheader("Answer")
     if body:

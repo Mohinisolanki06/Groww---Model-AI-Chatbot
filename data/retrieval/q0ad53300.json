@@ -1,0 +1,15 @@
+{
+  "query_id": "q0ad53300",
+  "query": "ELSS lock-in?",
+  "filter_scheme": "HDFC ELSS Tax Saver",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "hits": [
+    {
+      "chunk_id": "amfi_elss_lockin_0006",
+      "score": 0.2857,
+      "url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes"
+    }
+  ],
+  "chosen_citation": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes",
+  "refusal_reason": null
+}

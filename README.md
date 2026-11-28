@@ -10,7 +10,7 @@ Facts-only RAG prototype over public mutual fund pages. See `PRD.md` for require
 py -m streamlit run src/ui/app.py
 ```
 
-If `streamlit` is on your PATH, `streamlit run src/ui/app.py` works too. The single screen shows the welcome line, three clickable example questions, the persistent **Facts-only. No investment advice.** note, one input with a submit button, the answer region, and the disclaimer in a footer expander. The UI calls `src/query/ask.py::handle`; it does not repeat any policy, retrieval, or generation logic.
+Run the command from the project root. If `streamlit` is on your PATH, `streamlit run src/ui/app.py` works too. The single screen shows the welcome line and the five in-scope schemes, three clickable example questions, the persistent **Facts-only. No investment advice.** note, one input with a submit button, the answer region (one link and the freshness line when present), and the disclaimer in a footer expander. The UI calls `src/query/ask.py::handle`; it does not repeat any policy, retrieval, or generation logic.
 
 Factual examples need `GROQ_API_KEY` in `.env`. Refusals, empty retrievals, and the disclaimer work without a key.
 
