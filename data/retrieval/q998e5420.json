@@ -1,0 +1,20 @@
+{
+  "query_id": "q998e5420",
+  "query": "What is the exit load of HDFC Large Cap?",
+  "filter_scheme": "HDFC Large Cap",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "hits": [
+    {
+      "chunk_id": "groww_largecap_0010",
+      "score": 0.3055,
+      "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "chunk_id": "groww_largecap_0013",
+      "score": 0.5452,
+      "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    }
+  ],
+  "chosen_citation": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "refusal_reason": null
+}

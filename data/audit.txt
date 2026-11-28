@@ -1,0 +1,50 @@
+CHUNK + RETRIEVAL AUDIT
+Manifest sources: 6 (5 ok)
+Chunks: 89  Embeddings: 89
+Unique chunk ids: 89
+Chunk/embedding ids align: True
+
+================================================================================
+SOURCE COVERAGE
+  groww_largecap         raw= 7313 chars  chunks= 15  covered= 3609 (49%)
+  groww_flexicap         raw= 9562 chars  chunks= 18  covered= 5921 (62%)
+  groww_elss             raw= 7673 chars  chunks= 16  covered= 4400 (57%)
+  groww_midcap           raw= 9080 chars  chunks= 17  covered= 5343 (59%)
+  amfi_elss_lockin       raw=15317 chars  chunks= 23  covered=15317 (100%)
+  hdfc_flexi_amc         FETCH FAILED: HTTP 403
+
+================================================================================
+FACT LABELS PRESENT IN CHUNKS
+  Expense ratio      4
+  Exit load         10
+  Minimum SIP        4
+  Min. for SIP       8
+  Lock-in            2
+  Riskometer         0
+  Benchmark          4
+  Statement          0
+  Very High risk    4
+
+Note: dropped raw text is limited to return-percentile headers, return
+calculators, returns/rankings tables, compare-similar-funds carousels,
+fund management/education sections, and 'Exit load, stamp duty and tax'
+section headers. The labelled fact rows under those headers are retained.
+'Riskometer' appears in the source text as
+'rated Very High risk'; no statement-download instructions exist in the corpus.
+
+================================================================================
+RETRIEVAL CHECKS
+  [PASS] What is the expense ratio of HDFC Large Cap Direct Growth?
+         top=groww_largecap_0003 section=Expense ratio text='Expense ratio\n0.98%'
+  [PASS] What is the exit load of HDFC Large Cap?
+         top=groww_largecap_0010 section=Exit load text='Exit load\nExit load of 1% if redeemed within 1 year'
+  [PASS] What is the minimum SIP for HDFC Mid Cap?
+         top=groww_midcap_0011 section=Min. for SIP text='Min. for SIP\n₹100'
+  [PASS] What is the riskometer of HDFC Mid Cap?
+         top=groww_midcap_0015 section=About text='About\nHDFC Mid Cap Fund Direct Growth\nHDFC Mid Cap Fund Direct Growth '
+  [PASS] What is the benchmark of HDFC Flexi Cap?
+         top=groww_flexicap_0018 section=Fund benchmark text='Fund benchmark\nNIFTY 500 Total Return Index\nScheme Information Documen'
+  [PASS] What is the ELSS lock-in period?
+         top=amfi_elss_lockin_0006 section=body text='orisation of mutual funds, a fund house can either offer a Contra Fund'
+  [PASS] How to download a capital-gains statement?
+         empty=True, reason=fact_not_in_chunks

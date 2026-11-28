@@ -1,0 +1,15 @@
+{
+  "query_id": "q8a15e59b",
+  "query": "What is the riskometer of HDFC Mid Cap?",
+  "filter_scheme": "HDFC Mid Cap",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "hits": [
+    {
+      "chunk_id": "groww_midcap_0015",
+      "score": 0.6174,
+      "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    }
+  ],
+  "chosen_citation": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+  "refusal_reason": null
+}

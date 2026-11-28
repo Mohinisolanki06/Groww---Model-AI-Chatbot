@@ -1,0 +1,7 @@
+id,url,publisher,scheme,fact_covered,fetched_at
+hdfc_flexi_amc,https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct,AMC,HDFC Flexi Cap,scheme overview,
+groww_largecap,https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth,Groww,HDFC Large Cap,expense ratio|exit load|minimum SIP,2026-11-27T12:04:04Z
+groww_flexicap,https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth,Groww,HDFC Flexi Cap,expense ratio|benchmark,2026-11-27T12:04:05Z
+groww_elss,https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth,Groww,HDFC ELSS Tax Saver,lock-in,2026-11-27T12:04:05Z
+groww_midcap,https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth,Groww,HDFC Mid Cap,riskometer|exit load,2026-11-27T12:04:06Z
+amfi_elss_lockin,https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes,AMFI,HDFC ELSS Tax Saver,lock-in,2026-11-27T12:04:07Z

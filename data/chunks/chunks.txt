@@ -1,0 +1,2969 @@
+CHUNKS (human-readable view)
+Generated from: data/chunks/chunks.jsonl
+Source of truth: data/chunks/chunks.jsonl
+Total chunks: 89
+
+================================================================================
+[1] chunk_id: amfi_elss_lockin_0001
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 0
+char_end: 794
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+Home
+/
+Investor Corner
+/
+Categorization of Mutual Fund Schemes
+Categorization of Mutual Fund Schemes
+As per SEBI guidelines on Categorization and Rationalization of schemes issued in October 2017, mutual fund schemes are classified as –
+Equity Schemes
+Debt Schemes
+Hybrid Schemes
+Solution Oriented Schemes – For Retirement and Children
+Other Schemes – Index Funds & ETFs and Fund of Funds
+– Under Equity category, Large, Mid and Small cap stocks have now been defined.
+– Naming convention of the schemes, especially debt schemes, as per the risk level of underlying portfolio (e.g., the erstwhile ‘Credit Opportunity Fund’ is now called “Credit Risk Fund”)
+– Balanced / Hybrid funds are further categorised into conservative hybrid fund, balanced hybrid fund and aggressive hybrid fund.
+EQUITY 
+-----
+
+[2] chunk_id: amfi_elss_lockin_0002
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 674
+char_end: 1460
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+id funds are further categorised into conservative hybrid fund, balanced hybrid fund and aggressive hybrid fund.
+EQUITY SCHEMES
+An equity Scheme is a fund that –
+– Primarily invests in equities and equity related instruments.
+– Seeks long term growth but could be volatile in the short term.
+– Suitable for investors with higher risk appetite and longer investment horizon.
+The objective of an equity fund is generally to seek long-term capital appreciation. Equity funds may focus on certain sectors of the market or may have a specific investment style, such as investing in value or growth stocks.
+Equity Fund Categories as per SEBI guidelines on Categorization and Rationalization of schemes
+Sector Specific Funds
+Sectoral funds invest in a particular sector of the economy such as 
+-----
+
+[3] chunk_id: amfi_elss_lockin_0003
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 1340
+char_end: 2138
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+nd Rationalization of schemes
+Sector Specific Funds
+Sectoral funds invest in a particular sector of the economy such as infrastructure, banking, technology or pharmaceuticals etc.
+– Since these funds focus on just one sector of the economy, they limit diversification, and are thus riskier.
+– Timing of investment into such funds are important, because the performance of the sectors tend to be cyclical.
+Examples of Sector Specific Funds - Equity Mutual Funds with an investment objective to invest in
+Pharma & Healthcare Sector
+Banking & Finance Sector:
+FMCG (fast moving consumer goods) and related sectors.
+Technology and related sectors
+Thematic funds
+Thematic funds select stocks of companies in industries that belong to a particular theme - For example, Infrastructure, Service industries, 
+-----
+
+[4] chunk_id: amfi_elss_lockin_0004
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 2018
+char_end: 2814
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+ stocks of companies in industries that belong to a particular theme - For example, Infrastructure, Service industries, PSUs or MNCs.
+They are more diversified than Sectoral Funds and hence have lower risk than Sectoral funds.
+Value Funds (Strategy and Style Based Funds)
+Equity funds may be categorized based on the valuation parameters adopted in stock selection, such as
+– Growth funds identify momentum stocks that are expected to perform better than the market
+– Value funds identify stocks that are currently undervalued but are expected to perform well over time as the value is unlocked
+Equity funds may hold a concentrated portfolio to benefit from stock selection.
+– These funds will have a higher risk since the effect of a wrong selection can be substantial on the portfolio’s return
+
+-----
+
+[5] chunk_id: amfi_elss_lockin_0005
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 2694
+char_end: 3491
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+ These funds will have a higher risk since the effect of a wrong selection can be substantial on the portfolio’s return
+Contra Funds
+Contra funds are equity mutual funds that take a contrarian view on the market.
+Underperforming stocks and sectors are picked at low price points with a view that they will perform in the long run.
+The portfolios of contra funds have defensive and beaten down stocks that have given negative returns during bear markets.
+These funds carry the risk of getting calls wrong as catching a trend before the herd is not possible in every market cycle and these funds typically underperform in a bull market.
+As per the SEBI guidelines on Scheme categorisation of mutual funds, a fund house can either offer a Contra Fund or a Value Fund, not both.
+Equity Linked Savings 
+-----
+
+[6] chunk_id: amfi_elss_lockin_0006
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 3371
+char_end: 4171
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+orisation of mutual funds, a fund house can either offer a Contra Fund or a Value Fund, not both.
+Equity Linked Savings Scheme (ELSS)
+ELSS invests at least 80% in stocks in accordance with Equity Linked Saving Scheme, 2005, notified by Ministry of Finance.
+Has lock-in period of 3 years (which is shortest amongst all other tax saving options)
+Currently eligible for deduction under Sec 80C of the Income Tax Act upto ₹1,50,000
+DEBT SCHEMES
+A debt fund (also known as income fund) is a fund that invests primarily in bonds or other debt securities.
+Debt funds invest in short and long-term securities issued by government, public financial institutions, companies
+– Treasury bills, Government Securities, Debentures, Commercial paper, Certificates of Deposit and others
+Debt funds can be categorized 
+-----
+
+[7] chunk_id: amfi_elss_lockin_0007
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 4051
+char_end: 4845
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+, Government Securities, Debentures, Commercial paper, Certificates of Deposit and others
+Debt funds can be categorized based on the tenor of the securities held in the portfolio and/or on the basis of the issuers of the securities or their fund management strategies, such as
+– Short-term funds, Medium-term funds, Long-term funds
+– Gilt fund, Treasury fund, Corporate bond fund, Infrastructure debt fund
+Floating rate funds, Dynamic Bond funds, Fixed Maturity Plans
+Debt funds have potential for income generation and capital preservation.
+Debt Fund Categories as per SEBI guidelines on Categorization and Rationalization of schemes
+Dynamic Bond funds alter the tenor of the securities in the portfolio in line with expectation on interest rates. The tenor is increased if interest rates are 
+-----
+
+[8] chunk_id: amfi_elss_lockin_0008
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 4725
+char_end: 5520
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+he securities in the portfolio in line with expectation on interest rates. The tenor is increased if interest rates are expected to go down and vice versa
+Floating rate funds invest in bonds whose interest are reset periodically so that the fund earns coupon income that is in line with current rates in the market, and eliminates interest rate risk to a large extent
+Short-Term Debt Funds
+The primary focus of short-term debt funds is coupon income. Short term debt funds have to also be evaluated for the credit risk they may take to earn higher coupon income. The tenor of the securities will define the return and risk of the fund.
+– Funds holding securities with lower tenors have lower risk and lower return.
+Liquid funds invest in securities with not more than 91 days to maturity.
+Ultra 
+-----
+
+[9] chunk_id: amfi_elss_lockin_0009
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 5400
+char_end: 6199
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+enors have lower risk and lower return.
+Liquid funds invest in securities with not more than 91 days to maturity.
+Ultra Short-Term Debt Funds hold a portfolio with a slightly higher tenor to earn higher coupon income.
+Short-Term Fund combine coupon income earned from a pre-dominantly short-term debt portfolio with some exposure to longer term securities to benefit from appreciation in price.
+Fixed Maturity Plans (FMPs)
+-FMPs are closed-ended funds which eliminate interest rate risk and lock-in a yield by investing only in securities whose maturity matches the maturity of the fund.
+– FMPs create an investment portfolio whose maturity profile match that of the FMP tenor.
+– Potential to provide better returns than liquid funds and Ultra Short Term Funds since investments are locked in
+– Low 
+-----
+
+[10] chunk_id: amfi_elss_lockin_0010
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 6079
+char_end: 6878
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+ Potential to provide better returns than liquid funds and Ultra Short Term Funds since investments are locked in
+– Low mark to market risk as investments are liquidated at maturity.
+– Investors commit money for a fixed period.
+– Investors cannot prematurely redeem the units from the fund
+– FMPs, being closed-end schemes are mandatorily listed - investors can buy or sell units of FMPs only on the stock exchange after the NFO.
+– Only Units held in dematerialized mode can be traded; therefore investors seeking liquidity in such schemes need to have a demat accoun
+Capital Protection Oriented Funds
+Capital Protection Oriented Funds are close-ended hybrid funds that create a portfolio of debt instruments and equity derivatives
+– The portfolio is structured to provide capital protection and is 
+-----
+
+[11] chunk_id: amfi_elss_lockin_0011
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 6758
+char_end: 7546
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+portfolio of debt instruments and equity derivatives
+– The portfolio is structured to provide capital protection and is rated by a credit rating agency on its ability to do so. The rating is reviewed every quarter.
+– The debt component of the portfolio has to be invested in instruments with the highest investment grade rating.
+– A portion of the amount brought in by the investors is invested in debt instruments that is expected to mature to the par value of the capital invested by investors into the fund. The capital is thus protected.
+– The remaining portion of the funds is used to invest in equity derivatives to generate higher returns
+Hybrid funds
+Hybrid funds Invest in a mix of equities and debt securities.
+SEBI has classified Hybrid funds into 7 sub-categories as follows:
+
+-----
+
+[12] chunk_id: amfi_elss_lockin_0012
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 7426
+char_end: 8225
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+nds Invest in a mix of equities and debt securities.
+SEBI has classified Hybrid funds into 7 sub-categories as follows:
+Solution-oriented & Other funds
+Hybrid funds
+Invest in a mix of equities and debt securities. They seek to find a ‘balance’ between growth and income by investing in both equity and debt.
+– The regular income earned from the debt instruments provide greater stability to the returns from such funds.
+– The proportion of equity and debt that will be held in the portfolio is indicated in the Scheme Information Document
+– Equity oriented hybrid funds (Aggressive Hybrid Funds) are ideal for investors looking for growth in their investment with some stability.
+– Debt-oriented hybrid funds (Conservative Hybrid Fund) are suitable for conservative investors looking for a boost in 
+-----
+
+[13] chunk_id: amfi_elss_lockin_0013
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 8105
+char_end: 8899
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+
+– Debt-oriented hybrid funds (Conservative Hybrid Fund) are suitable for conservative investors looking for a boost in returns with a small exposure to equity.
+– The risk and return of the fund will depend upon the equity exposure taken by the portfolio - Higher the allocation to equity, greater is the risk
+Multi Asset Funds
+A multi-asset fund offers exposure to a broad number of asset classes, often offering a level of diversification typically associated with institutional investing.
+Multi-asset funds may invest in a number of traditional equity and fixed income strategies, index-tracking funds, financial derivatives as well as commodity like gold.
+This diversity allows portfolio managers to potentially balance risk with reward and deliver steady, long-term returns for investors, 
+-----
+
+[14] chunk_id: amfi_elss_lockin_0014
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 8779
+char_end: 9578
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+ allows portfolio managers to potentially balance risk with reward and deliver steady, long-term returns for investors, particularly in volatile markets.
+Arbitrage Funds
+“Arbitrage” is the simultaneous purchase and sale of an asset to take advantage of the price differential in the two markets and profit from price difference of the asset on different markets or in different forms.
+– Arbitrage fund buys a stock in the cash market and simultaneously sells it in the Futures market at a higher price to generate returns from the difference in the price of the security in the two markets.
+– The fund takes equal but opposite positions in both the markets, thereby locking in the difference.
+– The positions have to be held until expiry of the derivative cycle and both positions need to be closed 
+-----
+
+[15] chunk_id: amfi_elss_lockin_0015
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 9458
+char_end: 10254
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+e difference.
+– The positions have to be held until expiry of the derivative cycle and both positions need to be closed at the same price to realize the difference.
+– The cash market price converges with the Futures market price at the end of the contract period. Thus it delivers risk-free profit for the investor/trader.
+– Price movements do not affect initial price differential because the profit in one market is set-off by the loss in the other market.
+– Since mutual funds invest own funds, the difference is fully the return.
+Hence, Arbitrage funds are considered to be a good choice for cautious investors who want to benefit from a volatile market without taking on too much risk.
+Index Funds
+Index funds create a portfolio that mirrors a market index.
+– The securities included in the 
+-----
+
+[16] chunk_id: amfi_elss_lockin_0016
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 10134
+char_end: 10925
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+too much risk.
+Index Funds
+Index funds create a portfolio that mirrors a market index.
+– The securities included in the portfolio and their weights are the same as that in the index
+– The fund manager does not rebalance the portfolio based on their view of the market or sector
+– Index funds are passively managed, which means that the fund manager makes only minor, periodic adjustments to keep the fund in line with its index. Hence, Index fund offers the same return and risk represented by the index it tracks.
+– The fees that an index fund can charge is capped at 1.5%
+Investors have the comfort of knowing the stocks that will form part of the portfolio, since the composition of the index is known.
+Exchange Traded Funds (ETFs)
+An ETF is a marketable security that tracks an index, a 
+-----
+
+[17] chunk_id: amfi_elss_lockin_0017
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 10805
+char_end: 11604
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+composition of the index is known.
+Exchange Traded Funds (ETFs)
+An ETF is a marketable security that tracks an index, a commodity, bonds, or a basket of assets like an index fund.
+ETFs are listed on stock exchanges.
+Unlike regular mutual funds, an ETF trades like a common stock on a stock exchange. The traded price of an ETF changes throughout the day like any other stock, as it is bought and sold on the stock exchange.
+ETF Units are compulsorily held in Demat mode
+ETFs are passively managed, which means that the fund manager makes only minor, periodic adjustments to keep the fund in line with its index
+Because an ETF tracks an index without trying to outperform it, it incurs lower administrative costs than actively managed portfolios.
+Rather than investing in an ‘active’ fund managed by 
+-----
+
+[18] chunk_id: amfi_elss_lockin_0018
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 11484
+char_end: 12283
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+ncurs lower administrative costs than actively managed portfolios.
+Rather than investing in an ‘active’ fund managed by a fund manager, when one buy units of an ETF one is harnessing the power of the market itself.
+Suitable for investors seeking returns similar to index and liquidity similar to stocks
+Fund of Funds (FoF)
+Fund of funds are mutual fund schemes that invest in the units of other schemes of the same mutual fund or other mutual funds.
+The schemes selected for investment will be based on the investment objective of the FoF
+The FoF have two levels of expenses: that of the scheme whose units the FoF invests in and the expense of the FoF itself. Regulations limit the total expenses that can be charged across both levels as follows:
+– TER in respect of FoF investing liquid schemes, 
+-----
+
+[19] chunk_id: amfi_elss_lockin_0019
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 12163
+char_end: 12961
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+the total expenses that can be charged across both levels as follows:
+– TER in respect of FoF investing liquid schemes, index funds & ETFs has been capped @ 1%
+– TER of FoF investing in equity-oriented schemes has been capped @ 2.25%
+– TER of FoF investing in other schemes than mentioned above has been capped @2%.
+Gold Exchange Traded Funds (FoF)
+Gold ETFs are ETFs with gold as the underlying asset
+– The scheme will issue units against gold held. Each unit will represent a defined weight in gold, typically one gram.
+– The scheme will hold gold in form of physical gold or gold related instruments approved by SEBI.
+– Schemes can invest up to 20% of net assets in Gold Deposit Scheme of banks
+The price of ETF units moves in line with the price of gold on metal exchange.
+After the NFO, units 
+-----
+
+[20] chunk_id: amfi_elss_lockin_0020
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 12841
+char_end: 13637
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+sit Scheme of banks
+The price of ETF units moves in line with the price of gold on metal exchange.
+After the NFO, units are issued to intermediaries called authorized participants against gold or funds submitted. They can also redeem the units for the underlying gol
+Benefits of Gold ETFs
+Convenience --> option of holding gold electronically instead of physical gold.
+– Safer option to hold gold since there are no risks of theft or purity.
+– Provides easy liquidity and ease of transaction.
+For the purpose of capital gains taxation, Gold ETFs are considered as "Specified Mutual Funds" (i.e., non-equity oriented mutual funds).
+No wealth tax is applicable on Gold ETFs .
+International Funds
+International funds enable investments in markets outside India, by holding in their portfolio one or 
+-----
+
+[21] chunk_id: amfi_elss_lockin_0021
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 13517
+char_end: 14317
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+ternational Funds
+International funds enable investments in markets outside India, by holding in their portfolio one or more of the following:
+– Equity of companies listed abroad.
+– ADRs and GDRs of Indian companies.
+– Debt of companies listed abroad.
+– ETFs of other countries.
+– Units of passive index funds in other countries.
+– Units of actively managed mutual funds in other countries.
+International equity funds may also hold some of their portfolios in Indian equity or debt.
+– They can hold some portion of the portfolio in money market instruments to manage liquidity.
+International funds gives the investor additional benefits of
+– Diversification, since global markets may have a low correlation with domestic markets.
+– Investment options that may not be available domestically.
+– Access 
+-----
+
+[22] chunk_id: amfi_elss_lockin_0022
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 14197
+char_end: 14996
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+may have a low correlation with domestic markets.
+– Investment options that may not be available domestically.
+– Access to companies that are global leaders in their field.
+There are risks associated with investing in such funds, such as –
+– Political events and macro economic factors that are less familiar and therefore difficult to interpret
+– Movements in foreign exchange rate may affect the return on redemption
+– Countries may change their investment policy towards global investors.
+For the purpose of taxation, these funds are considered as non-equity oriented mutual fund schemes.
+Hide Menu
+What's Covered?
+EQUITY SCHEMES
+Sector Specific Funds
+Thematic funds
+Value Funds (Strategy and Style Based Funds)
+Contra Funds
+Equity Linked Savings Scheme (ELSS)
+DEBT SCHEMES
+Short-Term Debt Funds
+
+-----
+
+[23] chunk_id: amfi_elss_lockin_0023
+source_id: amfi_elss_lockin
+url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+publisher: AMFI
+scheme: HDFC ELSS Tax Saver
+section: body
+char_start: 14876
+char_end: 15317
+fetched_at: 2026-11-27T12:04:07Z
+chunking_strategy: structure_first
+text:
+-----
+ds (Strategy and Style Based Funds)
+Contra Funds
+Equity Linked Savings Scheme (ELSS)
+DEBT SCHEMES
+Short-Term Debt Funds
+Fixed Maturity Plans (FMPs)
+Capital Protection Oriented Funds
+Hybrid funds
+Multi Asset Funds
+Arbitrage Funds
+Index Funds
+Exchange Traded Funds (ETFs)
+Fund of Funds (FoF)
+Gold Exchange Traded Funds (FoF)
+Benefits of Gold ETFs
+International Funds
+Related Topics
+Types of MF Schemes
+Risks in MF
+Advantages of Investing in MF
+-----
+
+[24] chunk_id: groww_elss_0001
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: NAV: 26 Nov '26
+char_start: 53
+char_end: 78
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+NAV: 26 Nov '26
+₹1,593.01
+-----
+
+[25] chunk_id: groww_elss_0002
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Min. for SIP
+char_start: 79
+char_end: 126
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Min. for SIP
+₹500
+Fund size (AUM)
+₹15,108.43 Cr
+-----
+
+[26] chunk_id: groww_elss_0003
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Expense ratio
+char_start: 127
+char_end: 146
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Expense ratio
+1.18%
+-----
+
+[27] chunk_id: groww_elss_0004
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Rating
+char_start: 147
+char_end: 155
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Rating
+5
+-----
+
+[28] chunk_id: groww_elss_0005
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Holdings (
+char_start: 370
+char_end: 1165
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Holdings (
+64
+)
+ICICI Bank Ltd
+Financial
+Equity
+9.48%
+HDFC Bank Ltd
+Financial
+Equity
+7.61%
+Axis Bank Ltd
+Financial
+Equity
+6.44%
+Kotak Mahindra Bank Ltd
+Financial
+Equity
+5.35%
+Bharti Airtel Ltd
+Technology
+Equity
+4.95%
+State Bank of India
+Financial
+Equity
+4.46%
+Maruti Suzuki India Ltd
+Consumer Discretionary
+Equity
+4.15%
+HCL Technologies Ltd
+Technology
+Equity
+3.38%
+SBI Life Insurance Company Ltd
+Financial
+Equity
+2.78%
+Reliance Industries Ltd
+Energy & Utilities
+Equity
+2.56%
+Zomato Ltd
+Technology
+Equity
+2.56%
+Hyundai Motor India Ltd.
+Consumer Discretionary
+Equity
+2.53%
+Bajaj Auto Ltd
+Consumer Discretionary
+Equity
+1.77%
+Apollo Hospitals Enterprise Ltd
+Healthcare
+Equity
+1.68%
+Tata Steel Ltd
+Materials
+Equity
+1.66%
+Larsen & Toubro Ltd
+Industrials
+Equity
+1.62%
+Britannia Industries Ltd
+Consumer 
+-----
+
+[29] chunk_id: groww_elss_0006
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Holdings (
+char_start: 1045
+char_end: 1844
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+8%
+Tata Steel Ltd
+Materials
+Equity
+1.66%
+Larsen & Toubro Ltd
+Industrials
+Equity
+1.62%
+Britannia Industries Ltd
+Consumer Staples
+Equity
+1.61%
+JSW Steel Ltd
+Materials
+Equity
+1.52%
+Dr. Lal Pathlabs Ltd
+Healthcare
+Equity
+1.44%
+Bosch Ltd
+Consumer Discretionary
+Equity
+1.41%
+Karur Vysya Bank Ltd
+Financial
+Equity
+1.41%
+Interglobe Aviation Ltd
+Industrials
+Equity
+1.32%
+Hindustan Aeronautics Ltd
+Industrials
+Equity
+1.20%
+Tech Mahindra Ltd
+Technology
+Equity
+1.19%
+Alkem Laboratories Ltd
+Healthcare
+Equity
+1.18%
+Jubilant FoodWorks Ltd
+Consumer Discretionary
+Equity
+1.18%
+Mphasis Ltd
+Technology
+Equity
+1.17%
+Metropolis Healthcare Ltd
+Healthcare
+Equity
+1.16%
+Infosys Ltd
+Technology
+Equity
+1.14%
+Cipla Ltd
+Healthcare
+Equity
+1.13%
+ICICI Lombard General Insurance Company Ltd
+Financial
+Equity
+1.09%
+JSW Energy Ltd
+
+-----
+
+[30] chunk_id: groww_elss_0007
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Holdings (
+char_start: 1724
+char_end: 2515
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+14%
+Cipla Ltd
+Healthcare
+Equity
+1.13%
+ICICI Lombard General Insurance Company Ltd
+Financial
+Equity
+1.09%
+JSW Energy Ltd
+Energy & Utilities
+Equity
+1.08%
+Star Health & Allied Insurance Co. Ltd
+Financial
+Equity
+1.05%
+United Spirits Ltd
+Consumer Staples
+Equity
+1.00%
+Power Grid Corporation of India Ltd
+Energy & Utilities
+Equity
+0.96%
+Lupin Ltd
+Healthcare
+Equity
+0.93%
+Cummins India Ltd
+Industrials
+Equity
+0.93%
+ICICI Prudential Asset Management Company Ltd.
+Financial
+Equity
+0.90%
+IIFL Wealth Management Ltd
+Financial
+Equity
+0.88%
+Eicher Motors Ltd
+Consumer Discretionary
+Equity
+0.86%
+PB Fintech Ltd
+Financial
+Equity
+0.84%
+Godrej Consumer Products Ltd
+Consumer Staples
+Equity
+0.79%
+Hindustan Unilever Ltd
+Consumer Staples
+Equity
+0.77%
+Chalet Hotels Ltd
+Consumer Discretionary
+Equity
+0.76%
+Repo
+
+-----
+
+[31] chunk_id: groww_elss_0008
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Holdings (
+char_start: 2395
+char_end: 3195
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+y
+0.79%
+Hindustan Unilever Ltd
+Consumer Staples
+Equity
+0.77%
+Chalet Hotels Ltd
+Consumer Discretionary
+Equity
+0.76%
+Repo
+Unspecified
+Repo
+0.73%
+Havells India Ltd
+Consumer Discretionary
+Equity
+0.72%
+Mahindra & Mahindra Ltd
+Consumer Discretionary
+Equity
+0.66%
+Bharat Electronics Ltd
+Industrials
+Equity
+0.53%
+Birla Corporation Ltd
+Materials
+Equity
+0.51%
+Life Insurance Corporation of India
+Financial
+Equity
+0.47%
+Suven Pharmaceuticals Ltd
+Healthcare
+Equity
+0.42%
+The Ramco Cements Ltd
+Materials
+Equity
+0.38%
+GOVERNMENT OF INDIA 31719 GOI 20JU27 7.38 FV RS 100
+Entities
+GOI Securities
+0.33%
+Cyient Ltd
+Technology
+Equity
+0.29%
+TeamLease Services Ltd
+Industrials
+Equity
+0.29%
+Rubicon Research Ltd.
+Healthcare
+Equity
+0.24%
+Hitachi Energy India Ltd
+Industrials
+Equity
+0.18%
+Tata Motors Ltd
+Industrials
+Equity
+
+-----
+
+[32] chunk_id: groww_elss_0009
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Holdings (
+char_start: 3075
+char_end: 3573
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+earch Ltd.
+Healthcare
+Equity
+0.24%
+Hitachi Energy India Ltd
+Industrials
+Equity
+0.18%
+Tata Motors Ltd
+Industrials
+Equity
+0.16%
+JK Lakshmi Cement Ltd
+Materials
+Equity
+0.07%
+SBI Funds Management Ltd
+Financial
+Equity
+0.05%
+Net Current Assets
+Unspecified
+Net Current Assets
+0.03%
+ABB India Ltd
+Industrials
+Equity
+0.03%
+Westlife Development Ltd
+Consumer Discretionary
+Equity
+0.02%
+Bajaj Electricals Ltd
+Consumer Discretionary
+Equity
+0.01%
+See All
+Min. for 1st investment
+₹500
+Min. for 2nd investment
+₹500
+-----
+
+[33] chunk_id: groww_elss_0010
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Min. for SIP
+char_start: 3574
+char_end: 3591
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Min. for SIP
+₹500
+-----
+
+[34] chunk_id: groww_elss_0011
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Exit load
+char_start: 3812
+char_end: 3825
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Exit load
+Nil
+-----
+
+[35] chunk_id: groww_elss_0012
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Stamp duty on investment:
+char_start: 3826
+char_end: 3899
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Stamp duty on investment:
+0.005% (from July 1st, 2020)
+from July 1st 2020
+-----
+
+[36] chunk_id: groww_elss_0013
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Tax implication
+char_start: 3900
+char_end: 4073
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Tax implication
+If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
+-----
+
+[37] chunk_id: groww_elss_0014
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: About
+char_start: 6370
+char_end: 6954
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+About
+HDFC ELSS Tax Saver Fund Direct Plan Growth
+HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 26 Nov 2026 is ₹1,593.01.
+The HDFC ELSS Tax Saver Fund Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500.
+;
+-----
+
+[38] chunk_id: groww_elss_0015
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Investment Objective
+char_start: 6955
+char_end: 7117
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Investment Objective
+The scheme seeks to generate capital appreciation / income from a portfolio, comprising predominantly of equity & equity related instruments.
+-----
+
+[39] chunk_id: groww_elss_0016
+source_id: groww_elss
+url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+publisher: Groww
+scheme: HDFC ELSS Tax Saver
+section: Fund benchmark
+char_start: 7118
+char_end: 7194
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Fund benchmark
+NIFTY 500 Total Return Index
+Scheme Information Document(SID)
+-----
+
+[40] chunk_id: groww_flexicap_0001
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: NAV: 26 Nov '26
+char_start: 53
+char_end: 78
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+NAV: 26 Nov '26
+₹2,429.14
+-----
+
+[41] chunk_id: groww_flexicap_0002
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Min. for SIP
+char_start: 79
+char_end: 128
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Min. for SIP
+₹100
+Fund size (AUM)
+₹1,10,441.27 Cr
+-----
+
+[42] chunk_id: groww_flexicap_0003
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Expense ratio
+char_start: 129
+char_end: 148
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Expense ratio
+0.74%
+-----
+
+[43] chunk_id: groww_flexicap_0004
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Rating
+char_start: 149
+char_end: 157
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Rating
+5
+-----
+
+[44] chunk_id: groww_flexicap_0005
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Holdings (
+char_start: 372
+char_end: 1170
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Holdings (
+90
+)
+ICICI Bank Ltd
+Financial
+Equity
+9.28%
+HDFC Bank Ltd
+Financial
+Equity
+5.79%
+Axis Bank Ltd
+Financial
+Equity
+5.55%
+State Bank of India
+Financial
+Equity
+3.88%
+Zomato Ltd
+Technology
+Equity
+3.76%
+Kotak Mahindra Bank Ltd
+Financial
+Equity
+3.75%
+SBI Life Insurance Company Ltd
+Financial
+Equity
+3.13%
+Larsen & Toubro Ltd
+Industrials
+Equity
+3.11%
+Bharti Airtel Ltd
+Technology
+Equity
+3.07%
+Interglobe Aviation Ltd
+Industrials
+Equity
+2.88%
+HCL Technologies Ltd
+Technology
+Equity
+2.72%
+Cipla Ltd
+Healthcare
+Equity
+2.48%
+Maruti Suzuki India Ltd
+Consumer Discretionary
+Equity
+2.46%
+Eicher Motors Ltd
+Consumer Discretionary
+Equity
+2.28%
+Repo
+Unspecified
+Repo
+2.08%
+Power Grid Corporation of India Ltd
+Energy & Utilities
+Equity
+2.04%
+Max Healthcare Institute Ltd
+Healthcare
+Equity
+1.81%
+Nexus Select 
+-----
+
+[45] chunk_id: groww_flexicap_0006
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Holdings (
+char_start: 1050
+char_end: 1846
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+poration of India Ltd
+Energy & Utilities
+Equity
+2.04%
+Max Healthcare Institute Ltd
+Healthcare
+Equity
+1.81%
+Nexus Select Trust
+Industrials
+Real Estate Investment Trusts
+1.59%
+Persistent Systems Ltd
+Technology
+Equity
+1.57%
+Hyundai Motor India Ltd.
+Consumer Discretionary
+Equity
+1.56%
+Reliance Industries Ltd
+Energy & Utilities
+Equity
+1.46%
+Divi's Laboratories Ltd
+Healthcare
+Equity
+1.44%
+JSW Steel Ltd
+Materials
+Equity
+1.41%
+Piramal Pharma Ltd
+Healthcare
+Equity
+1.41%
+Bosch Ltd
+Consumer Discretionary
+Equity
+1.24%
+Apollo Hospitals Enterprise Ltd
+Healthcare
+Equity
+1.12%
+PB Fintech Ltd
+Financial
+Equity
+1.06%
+TVS Motor Company Ltd
+Consumer Discretionary
+Equity
+1.05%
+Ultratech Cement Ltd
+Materials
+Equity
+0.89%
+Lupin Ltd
+Healthcare
+Equity
+0.89%
+Lenskart Solutions Ltd.
+Consumer Discretionary
+Equity
+
+-----
+
+[46] chunk_id: groww_flexicap_0007
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Holdings (
+char_start: 1726
+char_end: 2524
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+ment Ltd
+Materials
+Equity
+0.89%
+Lupin Ltd
+Healthcare
+Equity
+0.89%
+Lenskart Solutions Ltd.
+Consumer Discretionary
+Equity
+0.87%
+Varroc Engineering Ltd
+Consumer Discretionary
+Equity
+0.80%
+Tata Steel Ltd
+Materials
+Equity
+0.78%
+Britannia Industries Ltd
+Consumer Staples
+Equity
+0.76%
+Aster DM Healthcare Ltd
+Healthcare
+Equity
+0.75%
+BSE Ltd
+Financial
+Equity
+0.73%
+FSN E-Commerce Ventures Ltd
+Consumer Discretionary
+Equity
+0.72%
+Dr. Lal Pathlabs Ltd
+Healthcare
+Equity
+0.69%
+Bharat Electronics Ltd
+Industrials
+Equity
+0.69%
+United Spirits Ltd
+Consumer Staples
+Equity
+0.69%
+HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/-
+Technology
+Equity
+0.58%
+Neuland Laboratories Ltd
+Healthcare
+Equity
+0.58%
+ACME Solar Holdings Ltd.
+Energy & Utilities
+Equity
+0.57%
+Anthem Biosciences Ltd.
+Healthcare
+Equity
+0.56%
+Kalpataru 
+-----
+
+[47] chunk_id: groww_flexicap_0008
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Holdings (
+char_start: 2404
+char_end: 3203
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+.58%
+ACME Solar Holdings Ltd.
+Energy & Utilities
+Equity
+0.57%
+Anthem Biosciences Ltd.
+Healthcare
+Equity
+0.56%
+Kalpataru Power Transmission Ltd
+Industrials
+Equity
+0.55%
+Embassy Office Parks REIT
+Real Estate
+Real Estate Investment Trusts
+0.54%
+Craftsman Automation Ltd
+Consumer Discretionary
+Equity
+0.54%
+JSW Infrastructure Ltd
+Industrials
+Equity
+0.53%
+NUVOCO Vistas Corp Ltd
+Materials
+Equity
+0.51%
+Bajaj Auto Ltd
+Consumer Discretionary
+Equity
+0.47%
+Adani Enterprises Ltd
+Materials
+Equity
+0.47%
+Havells India Ltd
+Consumer Discretionary
+Equity
+0.45%
+CORONA Remedies Ltd.
+Healthcare
+Equity
+0.45%
+Vishal Mega Mart Ltd.
+Consumer Staples
+Equity
+0.45%
+Prestige Estates Projects Ltd
+Real Estate
+Equity
+0.44%
+ICICI Prudential Asset Management Company Ltd.
+Financial
+Equity
+0.43%
+Ashok Leyland Ltd
+Industrials
+
+-----
+
+[48] chunk_id: groww_flexicap_0009
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Holdings (
+char_start: 3083
+char_end: 3873
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Estate
+Equity
+0.44%
+ICICI Prudential Asset Management Company Ltd.
+Financial
+Equity
+0.43%
+Ashok Leyland Ltd
+Industrials
+Equity
+0.42%
+Nippon Life India Asset Management Ltd
+Financial
+Equity
+0.40%
+SBI Funds Management Ltd
+Financial
+Equity
+0.38%
+Ather Energy Ltd.
+Consumer Discretionary
+Equity
+0.37%
+Sapphire Foods India Ltd
+Consumer Discretionary
+Equity
+0.36%
+Mphasis Ltd
+Technology
+Equity
+0.34%
+Mahindra CIE Automotive Ltd
+Consumer Discretionary
+Equity
+0.32%
+Metropolis Healthcare Ltd
+Healthcare
+Equity
+0.32%
+ABB India Ltd
+Industrials
+Equity
+0.31%
+Restaurant Brands Asia Ltd
+Consumer Discretionary
+Equity
+0.27%
+Dixon Technologies (India) Ltd
+Consumer Discretionary
+Equity
+0.27%
+Molbio Diagnostics Ltd.
+Healthcare
+Equity
+0.27%
+GOVERNMENT OF INDIA 31719 GOI 20JU27 7.38 FV RS 100
+Entities
+GOI 
+-----
+
+[49] chunk_id: groww_flexicap_0010
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Holdings (
+char_start: 3753
+char_end: 4553
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+
+0.27%
+Molbio Diagnostics Ltd.
+Healthcare
+Equity
+0.27%
+GOVERNMENT OF INDIA 31719 GOI 20JU27 7.38 FV RS 100
+Entities
+GOI Securities
+0.26%
+The Ramco Cements Ltd
+Materials
+Equity
+0.26%
+Crompton Greaves Consumer Electricals Ltd
+Consumer Discretionary
+Equity
+0.25%
+Sona BLW Precision Forgings Ltd
+Consumer Discretionary
+Equity
+0.25%
+Escorts Kubota Ltd
+Industrials
+Equity
+0.25%
+Apar Industries Ltd
+Diversified
+Equity
+0.24%
+Biocon Ltd
+Healthcare
+Equity
+0.23%
+Hindustan Petroleum Corporation Ltd
+Energy & Utilities
+Equity
+0.22%
+Diamond Power Infrastructure Ltd
+Industrials
+Equity
+0.22%
+JK Lakshmi Cement Ltd
+Materials
+Equity
+0.21%
+Rubicon Research Ltd.
+Healthcare
+Equity
+0.21%
+Swiggy Ltd.
+Technology
+Equity
+0.17%
+Jio Platforms Ltd
+Technology
+Equity
+0.17%
+Sai Life Sciences Ltd.
+Healthcare
+Equity
+0.14%
+Multi 
+-----
+
+[50] chunk_id: groww_flexicap_0011
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Holdings (
+char_start: 4433
+char_end: 5060
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+
+Technology
+Equity
+0.17%
+Jio Platforms Ltd
+Technology
+Equity
+0.17%
+Sai Life Sciences Ltd.
+Healthcare
+Equity
+0.14%
+Multi Commodity Exchange Of India Ltd
+Financial
+Equity
+0.12%
+Infosys Ltd
+Technology
+Equity
+0.12%
+Tenneco Clean Air India Ltd.
+Consumer Discretionary
+Equity
+0.12%
+GOVERNMENT OF INDIA 33618 GOI 13NV30 7.32 FV RS 100
+Entities
+GOI Securities
+0.10%
+7.37% GOI CG 23-10-2028
+Entities
+GOI Securities
+0.09%
+EAAA India Alternatives Ltd.
+Financial
+Equity
+0.06%
+Dr. Reddy's Laboratories Ltd
+Healthcare
+Equity
+0.01%
+Net Payables
+Unspecified
+Net Payables
+-0.09%
+See All
+Min. for 1st investment
+₹100
+Min. for 2nd investment
+₹100
+-----
+
+[51] chunk_id: groww_flexicap_0012
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Min. for SIP
+char_start: 5061
+char_end: 5078
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Min. for SIP
+₹100
+-----
+
+[52] chunk_id: groww_flexicap_0013
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Exit load
+char_start: 5308
+char_end: 5359
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Exit load
+Exit load of 1% if redeemed within 1 year
+-----
+
+[53] chunk_id: groww_flexicap_0014
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Stamp duty on investment:
+char_start: 5360
+char_end: 5433
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Stamp duty on investment:
+0.005% (from July 1st, 2020)
+from July 1st 2020
+-----
+
+[54] chunk_id: groww_flexicap_0015
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Tax implication
+char_start: 5434
+char_end: 5607
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Tax implication
+If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
+-----
+
+[55] chunk_id: groww_flexicap_0016
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: About
+char_start: 8263
+char_end: 8845
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+About
+HDFC Flexi Cap Direct Plan Growth
+HDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 26 Nov 2026 is ₹2,429.14.
+The HDFC Flexi Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
+;
+-----
+
+[56] chunk_id: groww_flexicap_0017
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Investment Objective
+char_start: 8846
+char_end: 9006
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Investment Objective
+The scheme seeks to generate capital appreciation / income from a portfolio, predominantly invested in equity & equity related instruments.
+-----
+
+[57] chunk_id: groww_flexicap_0018
+source_id: groww_flexicap
+url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+publisher: Groww
+scheme: HDFC Flexi Cap
+section: Fund benchmark
+char_start: 9007
+char_end: 9083
+fetched_at: 2026-11-27T12:04:05Z
+chunking_strategy: structure_first
+text:
+-----
+Fund benchmark
+NIFTY 500 Total Return Index
+Scheme Information Document(SID)
+-----
+
+[58] chunk_id: groww_largecap_0001
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: NAV: 26 Nov '26
+char_start: 53
+char_end: 78
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+NAV: 26 Nov '26
+₹1,296.58
+-----
+
+[59] chunk_id: groww_largecap_0002
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Min. for SIP
+char_start: 79
+char_end: 126
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+Min. for SIP
+₹100
+Fund size (AUM)
+₹37,466.30 Cr
+-----
+
+[60] chunk_id: groww_largecap_0003
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Expense ratio
+char_start: 127
+char_end: 146
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+Expense ratio
+0.98%
+-----
+
+[61] chunk_id: groww_largecap_0004
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Rating
+char_start: 147
+char_end: 155
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+Rating
+4
+-----
+
+[62] chunk_id: groww_largecap_0005
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Holdings (
+char_start: 368
+char_end: 1166
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+Holdings (
+48
+)
+ICICI Bank Ltd
+Financial
+Equity
+10.30%
+Bharti Airtel Ltd
+Technology
+Equity
+7.23%
+HDFC Bank Ltd
+Financial
+Equity
+7.17%
+Kotak Mahindra Bank Ltd
+Financial
+Equity
+6.70%
+Titan Company Ltd
+Consumer Discretionary
+Equity
+4.88%
+Torrent Pharmaceuticals Ltd
+Healthcare
+Equity
+3.92%
+Axis Bank Ltd
+Financial
+Equity
+3.48%
+Repo
+Unspecified
+Repo
+3.48%
+Reliance Industries Ltd
+Energy & Utilities
+Equity
+3.12%
+Bajaj Finserv Ltd
+Financial
+Equity
+2.93%
+Zomato Ltd
+Technology
+Equity
+2.78%
+Bajaj Auto Ltd
+Consumer Discretionary
+Equity
+2.66%
+Infosys Ltd
+Technology
+Equity
+2.61%
+Lupin Ltd
+Healthcare
+Equity
+2.48%
+Cholamandalam Investment & Finance Company Ltd
+Financial
+Equity
+2.22%
+Ambuja Cements Ltd
+Materials
+Equity
+2.07%
+Larsen & Toubro Ltd
+Industrials
+Equity
+2.03%
+Interglobe Aviation Ltd
+Industrials
+
+-----
+
+[63] chunk_id: groww_largecap_0006
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Holdings (
+char_start: 1046
+char_end: 1846
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+uja Cements Ltd
+Materials
+Equity
+2.07%
+Larsen & Toubro Ltd
+Industrials
+Equity
+2.03%
+Interglobe Aviation Ltd
+Industrials
+Equity
+1.95%
+NTPC Ltd
+Energy & Utilities
+Equity
+1.88%
+State Bank of India
+Financial
+Equity
+1.83%
+Mankind Pharma Ltd.
+Healthcare
+Equity
+1.82%
+Tata Motors Ltd
+Industrials
+Equity
+1.81%
+United Spirits Ltd
+Consumer Staples
+Equity
+1.70%
+Max Healthcare Institute Ltd
+Healthcare
+Equity
+1.52%
+Indusind Bank Ltd
+Financial
+Equity
+1.38%
+Tata Consumer Products Ltd
+Consumer Staples
+Equity
+1.38%
+ICICI Prudential Asset Management Company Ltd.
+Financial
+Equity
+1.34%
+Havells India Ltd
+Consumer Discretionary
+Equity
+1.17%
+Hyundai Motor India Ltd.
+Consumer Discretionary
+Equity
+1.12%
+Vishal Mega Mart Ltd.
+Consumer Staples
+Equity
+1.11%
+Adani Ports and Special Economic Zone Ltd
+Industrials
+Equity
+
+-----
+
+[64] chunk_id: groww_largecap_0007
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Holdings (
+char_start: 1726
+char_end: 2522
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+
+1.12%
+Vishal Mega Mart Ltd.
+Consumer Staples
+Equity
+1.11%
+Adani Ports and Special Economic Zone Ltd
+Industrials
+Equity
+1.08%
+Eicher Motors Ltd
+Consumer Discretionary
+Equity
+0.99%
+SRF Ltd
+Materials
+Equity
+0.87%
+Swiggy Ltd.
+Technology
+Equity
+0.87%
+TATA CAPITAL LIMITED EQ
+Financial
+Equity
+0.70%
+Dabur India Ltd
+Consumer Staples
+Equity
+0.67%
+Mahindra & Mahindra Ltd
+Consumer Discretionary
+Equity
+0.60%
+CG Power & Industrial Solutions Ltd
+Industrials
+Equity
+0.58%
+SBI Funds Management Ltd
+Financial
+Equity
+0.58%
+Jio Platforms Ltd
+Technology
+Equity
+0.51%
+GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100
+Entities
+GOI Securities
+0.50%
+Bharat Electronics Ltd
+Industrials
+Equity
+0.44%
+DLF Ltd
+Real Estate
+Equity
+0.39%
+Tata Motors Ltd
+Consumer Discretionary
+Equity
+0.38%
+Billionbrains Garage Ventures 
+-----
+
+[65] chunk_id: groww_largecap_0008
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Holdings (
+char_start: 2402
+char_end: 2770
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+.44%
+DLF Ltd
+Real Estate
+Equity
+0.39%
+Tata Motors Ltd
+Consumer Discretionary
+Equity
+0.38%
+Billionbrains Garage Ventures Ltd.
+Financial
+Equity
+0.30%
+Cummins India Ltd
+Industrials
+Equity
+0.27%
+National Stock Exchange Of India Ltd Equity
+Financial
+Equity
+0.25%
+Net Payables
+Unspecified
+Net Payables
+-0.05%
+See All
+Min. for 1st investment
+₹100
+Min. for 2nd investment
+₹100
+-----
+
+[66] chunk_id: groww_largecap_0009
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Min. for SIP
+char_start: 2771
+char_end: 2788
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+Min. for SIP
+₹100
+-----
+
+[67] chunk_id: groww_largecap_0010
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Exit load
+char_start: 3020
+char_end: 3071
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+Exit load
+Exit load of 1% if redeemed within 1 year
+-----
+
+[68] chunk_id: groww_largecap_0011
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Stamp duty on investment:
+char_start: 3072
+char_end: 3145
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+Stamp duty on investment:
+0.005% (from July 1st, 2020)
+from July 1st 2020
+-----
+
+[69] chunk_id: groww_largecap_0012
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Tax implication
+char_start: 3146
+char_end: 3319
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+Tax implication
+If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
+-----
+
+[70] chunk_id: groww_largecap_0013
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: About
+char_start: 6042
+char_end: 6623
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+About
+HDFC Large Cap Fund Direct Growth
+HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 26 Nov 2026 is ₹1,296.58.
+The HDFC Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
+;
+-----
+
+[71] chunk_id: groww_largecap_0014
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Investment Objective
+char_start: 6624
+char_end: 6761
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+Investment Objective
+The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.
+-----
+
+[72] chunk_id: groww_largecap_0015
+source_id: groww_largecap
+url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Large Cap
+section: Fund benchmark
+char_start: 6762
+char_end: 6838
+fetched_at: 2026-11-27T12:04:04Z
+chunking_strategy: structure_first
+text:
+-----
+Fund benchmark
+NIFTY 100 Total Return Index
+Scheme Information Document(SID)
+-----
+
+[73] chunk_id: groww_midcap_0001
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: NAV: 26 Nov '26
+char_start: 53
+char_end: 76
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+NAV: 26 Nov '26
+₹231.71
+-----
+
+[74] chunk_id: groww_midcap_0002
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Min. for SIP
+char_start: 77
+char_end: 126
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Min. for SIP
+₹100
+Fund size (AUM)
+₹1,00,687.07 Cr
+-----
+
+[75] chunk_id: groww_midcap_0003
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Expense ratio
+char_start: 127
+char_end: 146
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Expense ratio
+0.73%
+-----
+
+[76] chunk_id: groww_midcap_0004
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Rating
+char_start: 147
+char_end: 155
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Rating
+4
+-----
+
+[77] chunk_id: groww_midcap_0005
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Holdings (
+char_start: 370
+char_end: 1168
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Holdings (
+81
+)
+Repo
+Unspecified
+Repo
+7.02%
+The Federal Bank Ltd
+Financial
+Equity
+4.31%
+Ipca Laboratories Ltd
+Healthcare
+Equity
+3.47%
+AU Small Finance Bank Ltd
+Financial
+Equity
+3.47%
+Indian Bank
+Financial
+Equity
+3.17%
+Coforge Ltd
+Technology
+Equity
+3.17%
+Max Financial Services Ltd
+Financial
+Equity
+3.11%
+Glenmark Pharmaceuticals Ltd
+Healthcare
+Equity
+3.06%
+Balkrishna Industries Ltd
+Consumer Discretionary
+Equity
+2.95%
+Marico Ltd
+Consumer Staples
+Equity
+2.54%
+Fortis Healthcare Ltd
+Healthcare
+Equity
+2.42%
+Aurobindo Pharma Ltd
+Healthcare
+Equity
+2.23%
+Persistent Systems Ltd
+Technology
+Equity
+2.06%
+Hindustan Petroleum Corporation Ltd
+Energy & Utilities
+Equity
+2.06%
+Mphasis Ltd
+Technology
+Equity
+2.06%
+United Spirits Ltd
+Consumer Staples
+Equity
+2.03%
+Alkem Laboratories Ltd
+Healthcare
+Equity
+1.94%
+
+-----
+
+[78] chunk_id: groww_midcap_0006
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Holdings (
+char_start: 1048
+char_end: 1844
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Technology
+Equity
+2.06%
+United Spirits Ltd
+Consumer Staples
+Equity
+2.03%
+Alkem Laboratories Ltd
+Healthcare
+Equity
+1.94%
+Vishal Mega Mart Ltd.
+Consumer Staples
+Equity
+1.94%
+Gland Pharma Ltd
+Healthcare
+Equity
+1.87%
+Tata Communications Ltd
+Technology
+Equity
+1.86%
+Mahindra & Mahindra Financial Services Ltd
+Financial
+Equity
+1.83%
+Dabur India Ltd
+Consumer Staples
+Equity
+1.80%
+Cummins India Ltd
+Industrials
+Equity
+1.72%
+Union Bank of India
+Financial
+Equity
+1.66%
+Apollo Tyres Ltd
+Consumer Discretionary
+Equity
+1.58%
+Jindal Steel & Power Ltd
+Materials
+Equity
+1.55%
+Zomato Ltd
+Technology
+Equity
+1.47%
+Bosch Ltd
+Consumer Discretionary
+Equity
+1.46%
+Karur Vysya Bank Ltd
+Financial
+Equity
+1.39%
+Coromandel International Ltd
+Materials
+Equity
+1.26%
+AIA Engineering Ltd
+Industrials
+Equity
+1.22%
+Delhivery Ltd
+
+-----
+
+[79] chunk_id: groww_midcap_0007
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Holdings (
+char_start: 1724
+char_end: 2521
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+ty
+1.39%
+Coromandel International Ltd
+Materials
+Equity
+1.26%
+AIA Engineering Ltd
+Industrials
+Equity
+1.22%
+Delhivery Ltd
+Industrials
+Equity
+1.21%
+Godrej Consumer Products Ltd
+Consumer Staples
+Equity
+1.20%
+The Indian Hotels Company Ltd
+Consumer Discretionary
+Equity
+1.14%
+Indusind Bank Ltd
+Financial
+Equity
+1.11%
+Bharat Forge Ltd
+Consumer Discretionary
+Equity
+1.10%
+Star Health & Allied Insurance Co. Ltd
+Financial
+Equity
+1.09%
+PB Fintech Ltd
+Financial
+Equity
+1.02%
+HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/-
+Technology
+Equity
+1.00%
+Aster DM Healthcare Ltd
+Healthcare
+Equity
+0.96%
+ICICI Lombard General Insurance Company Ltd
+Financial
+Equity
+0.96%
+Havells India Ltd
+Consumer Discretionary
+Equity
+0.92%
+Redington Ltd
+Technology
+Equity
+0.90%
+Sona BLW Precision Forgings Ltd
+Consumer Discretionary
+
+-----
+
+[80] chunk_id: groww_midcap_0008
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Holdings (
+char_start: 2401
+char_end: 3199
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Discretionary
+Equity
+0.92%
+Redington Ltd
+Technology
+Equity
+0.90%
+Sona BLW Precision Forgings Ltd
+Consumer Discretionary
+Equity
+0.89%
+Nippon Life India Asset Management Ltd
+Financial
+Equity
+0.89%
+Escorts Kubota Ltd
+Industrials
+Equity
+0.76%
+Sundram Fasteners Ltd
+Industrials
+Equity
+0.74%
+Indraprastha Gas Ltd
+Energy & Utilities
+Equity
+0.71%
+City Union Bank Ltd
+Financial
+Equity
+0.71%
+Gujarat Fluorochemicals Ltd
+Materials
+Equity
+0.59%
+Petronet LNG Ltd
+Energy & Utilities
+Equity
+0.58%
+Dixon Technologies (India) Ltd
+Consumer Discretionary
+Equity
+0.56%
+Crompton Greaves Consumer Electricals Ltd
+Consumer Discretionary
+Equity
+0.55%
+Timken India Ltd
+Industrials
+Equity
+0.55%
+SKF India (Industrial) Ltd
+Industrials
+Equity
+0.55%
+ACC Ltd
+Materials
+Equity
+0.53%
+Supreme Industries Ltd
+Materials
+Equity
+0.52%
+
+-----
+
+[81] chunk_id: groww_midcap_0009
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Holdings (
+char_start: 3079
+char_end: 3876
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+ (Industrial) Ltd
+Industrials
+Equity
+0.55%
+ACC Ltd
+Materials
+Equity
+0.53%
+Supreme Industries Ltd
+Materials
+Equity
+0.52%
+Arvind Ltd
+Consumer Discretionary
+Equity
+0.40%
+Oracle Financial Services Software Ltd
+Technology
+Equity
+0.34%
+SKF India Ltd
+Industrials
+Equity
+0.33%
+Aarti Industries Ltd
+Materials
+Equity
+0.33%
+Cholamandalam Financial Holdings Ltd
+Financial
+Equity
+0.30%
+Vardhman Textiles Ltd
+Consumer Discretionary
+Equity
+0.28%
+Tube Investments Of India Ltd
+Consumer Discretionary
+Equity
+0.27%
+Vesuvius India Ltd
+Industrials
+Equity
+0.26%
+KEC International Ltd
+Diversified
+Equity
+0.26%
+Mahindra CIE Automotive Ltd
+Consumer Discretionary
+Equity
+0.25%
+Bharti Hexacom Ltd.
+Technology
+Equity
+0.22%
+Billionbrains Garage Ventures Ltd.
+Financial
+Equity
+0.19%
+Symphony Ltd
+Consumer Discretionary
+Equity
+
+-----
+
+[82] chunk_id: groww_midcap_0010
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Holdings (
+char_start: 3756
+char_end: 4506
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+ology
+Equity
+0.22%
+Billionbrains Garage Ventures Ltd.
+Financial
+Equity
+0.19%
+Symphony Ltd
+Consumer Discretionary
+Equity
+0.18%
+Colgate-Palmolive (India) Ltd
+Consumer Staples
+Equity
+0.18%
+LG Electronics India Ltd.
+Consumer Discretionary
+Equity
+0.17%
+Navneet Education Ltd
+Consumer Discretionary
+Equity
+0.17%
+Five-Star Business Finance Ltd
+Financial
+Equity
+0.15%
+Greenply Industries Ltd
+Materials
+Equity
+0.15%
+Greenlam Industries Ltd
+Materials
+Equity
+0.13%
+Dhanuka Agritech Ltd
+Materials
+Equity
+0.10%
+Jagran Prakashan Ltd
+Industrials
+Equity
+0.02%
+Greenpanel Industries Ltd
+Materials
+Equity
+0.01%
+KNR Constructions Ltd
+Industrials
+Equity
+0.00%
+Net Payables
+Unspecified
+Net Payables
+-0.11%
+See All
+Min. for 1st investment
+₹100
+Min. for 2nd investment
+₹100
+-----
+
+[83] chunk_id: groww_midcap_0011
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Min. for SIP
+char_start: 4507
+char_end: 4524
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Min. for SIP
+₹100
+-----
+
+[84] chunk_id: groww_midcap_0012
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Exit load
+char_start: 4751
+char_end: 4803
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Exit load
+Exit load of 1% if redeemed within 1 year.
+-----
+
+[85] chunk_id: groww_midcap_0013
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Stamp duty on investment:
+char_start: 4804
+char_end: 4877
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Stamp duty on investment:
+0.005% (from July 1st, 2020)
+from July 1st 2020
+-----
+
+[86] chunk_id: groww_midcap_0014
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Tax implication
+char_start: 4878
+char_end: 5051
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Tax implication
+If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
+-----
+
+[87] chunk_id: groww_midcap_0015
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: About
+char_start: 7817
+char_end: 8392
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+About
+HDFC Mid Cap Fund Direct Growth
+HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 26 Nov 2026 is ₹231.71.
+The HDFC Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
+;
+-----
+
+[88] chunk_id: groww_midcap_0016
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Investment Objective
+char_start: 8393
+char_end: 8528
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Investment Objective
+The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.
+-----
+
+[89] chunk_id: groww_midcap_0017
+source_id: groww_midcap
+url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+publisher: Groww
+scheme: HDFC Mid Cap
+section: Fund benchmark
+char_start: 8529
+char_end: 8612
+fetched_at: 2026-11-27T12:04:06Z
+chunking_strategy: structure_first
+text:
+-----
+Fund benchmark
+NIFTY Midcap 150 Total Return Index
+Scheme Information Document(SID)
+-----

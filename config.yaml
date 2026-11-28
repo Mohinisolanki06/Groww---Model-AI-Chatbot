@@ -1,0 +1,18 @@
+embedding:
+  model: sentence-transformers/all-MiniLM-L6-v2
+vector_store:
+  provider: chroma
+  persist_directory: data/chroma
+  collection: groww_mf_facts
+  distance: cosine
+retrieval:
+  top_k: 4
+  min_score: 0.35
+chunking:
+  strategy: structure_first
+  chunk_size: 800
+  chunk_overlap: 120
+llm:
+  provider: groq
+  model_env: LLM_MODEL
+  temperature: 0.1

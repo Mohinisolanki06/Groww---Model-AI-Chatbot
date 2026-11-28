@@ -1,0 +1,15 @@
+{
+  "query_id": "q1e6e76d2",
+  "query": "Tell me about ELSS",
+  "filter_scheme": null,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "hits": [
+    {
+      "chunk_id": "amfi_elss_lockin_0006",
+      "score": 0.3604,
+      "url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes"
+    }
+  ],
+  "chosen_citation": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes",
+  "refusal_reason": null
+}

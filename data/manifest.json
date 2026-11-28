@@ -1,0 +1,66 @@
+[
+  {
+    "source_id": "hdfc_flexi_amc",
+    "requested_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+    "final_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+    "http_status": 403,
+    "fetched_at": "2026-11-27T12:04:03Z",
+    "ok": false,
+    "error": "HTTP 403"
+  },
+  {
+    "source_id": "groww_largecap",
+    "requested_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+    "final_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+    "http_status": 200,
+    "fetched_at": "2026-11-27T12:04:04Z",
+    "ok": true,
+    "error": null,
+    "chunk_ok": true,
+    "chunk_error": null
+  },
+  {
+    "source_id": "groww_flexicap",
+    "requested_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+    "final_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+    "http_status": 200,
+    "fetched_at": "2026-11-27T12:04:05Z",
+    "ok": true,
+    "error": null,
+    "chunk_ok": true,
+    "chunk_error": null
+  },
+  {
+    "source_id": "groww_elss",
+    "requested_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+    "final_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+    "http_status": 200,
+    "fetched_at": "2026-11-27T12:04:05Z",
+    "ok": true,
+    "error": null,
+    "chunk_ok": true,
+    "chunk_error": null
+  },
+  {
+    "source_id": "groww_midcap",
+    "requested_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+    "final_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+    "http_status": 200,
+    "fetched_at": "2026-11-27T12:04:06Z",
+    "ok": true,
+    "error": null,
+    "chunk_ok": true,
+    "chunk_error": null
+  },
+  {
+    "source_id": "amfi_elss_lockin",
+    "requested_url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes",
+    "final_url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes",
+    "http_status": 200,
+    "fetched_at": "2026-11-27T12:04:07Z",
+    "ok": true,
+    "error": null,
+    "chunk_ok": true,
+    "chunk_error": null
+  }
+]

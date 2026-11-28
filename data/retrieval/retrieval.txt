@@ -1,0 +1,140 @@
+RETRIEVAL RECORDS (human-readable view)
+Source of truth: data/retrieval/q*.json
+Total records: 9
+
+================================================================================
+query_id: q0c0c35c7
+query: How to download a capital-gains statement?
+filter_scheme: None
+model: sentence-transformers/all-MiniLM-L6-v2
+refusal_reason: fact_not_in_chunks
+chosen_citation: https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct
+hits: 0
+
+================================================================================
+query_id: q1e6e76d2
+query: Tell me about ELSS
+filter_scheme: None
+model: sentence-transformers/all-MiniLM-L6-v2
+refusal_reason: None
+chosen_citation: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+hits: 1
+  [1] chunk_id: amfi_elss_lockin_0006
+       score: 0.3604
+       url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+       text: 'orisation of mutual funds, a fund house can either offer a Contra Fund or a Value Fund, not both.\nEquity Linked Savings Scheme (ELSS)\nELSS invests at least 80% in stocks in accordance with Equity Link'
+
+================================================================================
+query_id: q2ecf222c
+query: What is the minimum SIP for HDFC Mid Cap?
+filter_scheme: HDFC Mid Cap
+model: sentence-transformers/all-MiniLM-L6-v2
+refusal_reason: None
+chosen_citation: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+hits: 3
+  [1] chunk_id: groww_midcap_0011
+       score: 0.6095
+       url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+       text: 'Min. for SIP\n₹100'
+  [2] chunk_id: groww_midcap_0002
+       score: 0.5576
+       url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+       text: 'Min. for SIP\n₹100\nFund size (AUM)\n₹1,00,687.07 Cr'
+  [3] chunk_id: groww_midcap_0015
+       score: 0.5995
+       url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+       text: 'About\nHDFC Mid Cap Fund Direct Growth\nHDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Se'
+
+================================================================================
+query_id: q2ef2fa77
+query: What is the ELSS lock-in period?
+filter_scheme: None
+model: sentence-transformers/all-MiniLM-L6-v2
+refusal_reason: None
+chosen_citation: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+hits: 1
+  [1] chunk_id: amfi_elss_lockin_0006
+       score: 0.344
+       url: https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+       text: 'orisation of mutual funds, a fund house can either offer a Contra Fund or a Value Fund, not both.\nEquity Linked Savings Scheme (ELSS)\nELSS invests at least 80% in stocks in accordance with Equity Link'
+
+================================================================================
+query_id: q71e45fd5
+query: What is the benchmark of HDFC Flexi Cap?
+filter_scheme: HDFC Flexi Cap
+model: sentence-transformers/all-MiniLM-L6-v2
+refusal_reason: None
+chosen_citation: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+hits: 2
+  [1] chunk_id: groww_flexicap_0018
+       score: 0.3802
+       url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+       text: 'Fund benchmark\nNIFTY 500 Total Return Index\nScheme Information Document(SID)'
+  [2] chunk_id: groww_flexicap_0016
+       score: 0.5986
+       url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+       text: 'About\nHDFC Flexi Cap Direct Plan Growth\nHDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Dhruv'
+
+================================================================================
+query_id: q7807bf0a
+query: What is the expense ratio of HDFC Large Cap Direct Growth?
+filter_scheme: HDFC Large Cap
+model: sentence-transformers/all-MiniLM-L6-v2
+refusal_reason: None
+chosen_citation: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+hits: 3
+  [1] chunk_id: groww_largecap_0003
+       score: 0.4527
+       url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+       text: 'Expense ratio\n0.98%'
+  [2] chunk_id: groww_largecap_0013
+       score: 0.6845
+       url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+       text: 'About\nHDFC Large Cap Fund Direct Growth\nHDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Rahul'
+  [3] chunk_id: groww_largecap_0014
+       score: 0.4453
+       url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+       text: 'Investment Objective\nThe scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.'
+
+================================================================================
+query_id: q8a15e59b
+query: What is the riskometer of HDFC Mid Cap?
+filter_scheme: HDFC Mid Cap
+model: sentence-transformers/all-MiniLM-L6-v2
+refusal_reason: None
+chosen_citation: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+hits: 1
+  [1] chunk_id: groww_midcap_0015
+       score: 0.6174
+       url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+       text: 'About\nHDFC Mid Cap Fund Direct Growth\nHDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Se'
+
+================================================================================
+query_id: q998e5420
+query: What is the exit load of HDFC Large Cap?
+filter_scheme: HDFC Large Cap
+model: sentence-transformers/all-MiniLM-L6-v2
+refusal_reason: None
+chosen_citation: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+hits: 2
+  [1] chunk_id: groww_largecap_0010
+       score: 0.3055
+       url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+       text: 'Exit load\nExit load of 1% if redeemed within 1 year'
+  [2] chunk_id: groww_largecap_0013
+       score: 0.5452
+       url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+       text: 'About\nHDFC Large Cap Fund Direct Growth\nHDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Rahul'
+
+================================================================================
+query_id: q9f31fede
+query: What is the expense ratio?
+filter_scheme: HDFC Large Cap
+model: sentence-transformers/all-MiniLM-L6-v2
+refusal_reason: None
+chosen_citation: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+hits: 1
+  [1] chunk_id: groww_largecap_0003
+       score: 0.8212
+       url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+       text: 'Expense ratio\n0.98%'

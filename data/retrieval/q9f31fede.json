@@ -1,0 +1,15 @@
+{
+  "query_id": "q9f31fede",
+  "query": "What is the expense ratio?",
+  "filter_scheme": "HDFC Large Cap",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "hits": [
+    {
+      "chunk_id": "groww_largecap_0003",
+      "score": 0.8212,
+      "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    }
+  ],
+  "chosen_citation": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "refusal_reason": null
+}

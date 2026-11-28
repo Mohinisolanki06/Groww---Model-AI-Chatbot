@@ -1,0 +1,9 @@
+{
+  "query_id": "q0c0c35c7",
+  "query": "How to download a capital-gains statement?",
+  "filter_scheme": null,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "hits": [],
+  "chosen_citation": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct",
+  "refusal_reason": "fact_not_in_chunks"
+}

@@ -1,0 +1,25 @@
+{
+  "query_id": "q2ecf222c",
+  "query": "What is the minimum SIP for HDFC Mid Cap?",
+  "filter_scheme": "HDFC Mid Cap",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "hits": [
+    {
+      "chunk_id": "groww_midcap_0011",
+      "score": 0.6095,
+      "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "chunk_id": "groww_midcap_0002",
+      "score": 0.5576,
+      "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    },
+    {
+      "chunk_id": "groww_midcap_0015",
+      "score": 0.5995,
+      "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    }
+  ],
+  "chosen_citation": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+  "refusal_reason": null
+}
