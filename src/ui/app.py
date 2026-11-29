@@ -50,6 +50,11 @@ FRESHNESS_RE = re.compile(
 )
 
 
+def _mark_submitted() -> None:
+    """Treat Enter in the question box the same as clicking Submit."""
+    st.session_state["submitted"] = True
+
+
 def _source_label(url: str, root: Path) -> str:
     """Use publisher/scheme from sources.csv for the one visible anchor."""
     for row in read_sources(root / "sources.csv"):
@@ -97,7 +102,9 @@ def main() -> int:
             st.session_state["question"] = example
             st.session_state["submitted"] = True
 
-    st.text_input("Ask a factual question", key="question")
+    st.text_input(
+        "Ask a factual question", key="question", on_change=_mark_submitted
+    )
     example_submitted = st.session_state.pop("submitted", False)
     submitted = st.button("Submit", key="submit")
     if submitted or example_submitted:
