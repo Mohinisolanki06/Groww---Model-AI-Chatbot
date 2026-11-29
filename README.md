@@ -34,6 +34,8 @@ Set `GROQ_API_KEY` and `LLM_MODEL` in the Render dashboard; the gitignored `.env
 
 Without `GROQ_API_KEY`, the UI still shows refusals and the disclaimer, but fact questions show a clear missing-key message. Without the build step, `data/chroma/` is absent and fact questions show a rebuild/index error.
 
+Hugging Face advisory logs are silenced by default with `HF_HUB_VERBOSITY=error`. Optionally set `HF_TOKEN` in `.env` or Render for faster/rate-limit-free public model downloads; it is never required for a public model.
+
 ## Source list and fetch failures
 
 Sources are listed in `sources.csv`. Fetch status is recorded in `data/manifest.json`.

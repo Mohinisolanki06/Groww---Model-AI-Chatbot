@@ -103,6 +103,11 @@ def load_config(path: Path | None = None) -> Config:
     """
     load_dotenv(ROOT / ".env", override=False)
 
+    # Hugging Face warns about anonymous public-model downloads. This demo only
+    # needs the public MiniLM weights, so keep that advisory out of the console.
+    # A user-supplied value in .env or the environment still wins.
+    os.environ.setdefault("HF_HUB_VERBOSITY", "error")
+
     config_path = path or ROOT / "config.yaml"
     if not config_path.is_file():
         raise ConfigError(f"Config file not found: {config_path}")
