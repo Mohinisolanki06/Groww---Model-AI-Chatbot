@@ -4,6 +4,6 @@ lxml
 pyyaml
 python-dotenv
 sentence-transformers
-chromadb
+chromadb==1.5.9
 groq
-streamlit
+streamlit==1.67.0

@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import threading
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Mapping
@@ -16,6 +17,14 @@ from src.ingest.load import read_sources
 MODEL_METADATA_KEY = "embedding_model"
 _model: Any = None
 _model_name: str | None = None
+_MODEL_LOCK = threading.Lock()
+
+# Chroma's embedded client shares a process-wide system. Creating two
+# PersistentClients at once can expose a half-initialised RustBindingsAPI
+# (``'RustBindingsAPI' object has no attribute 'bindings'``). Cache one client
+# per configuration and serialise its first creation.
+_COLLECTION_LOCK = threading.Lock()
+_collection_cache: dict[tuple[str, ...], tuple[Any, Any]] = {}
 
 
 @dataclass(frozen=True)
@@ -48,16 +57,17 @@ class RetrievalResult:
 def _embed(text: str, model_name: str) -> list[float]:
     """Load the configured embedding model once per process."""
     global _model, _model_name
-    if _model is None or _model_name != model_name:
-        try:
-            from sentence_transformers import SentenceTransformer
-        except ImportError as exc:  # pragma: no cover - environment dependent
-            raise RuntimeError(
-                "sentence-transformers is required for retrieval. "
-                "Install it with `py -m pip install sentence-transformers`."
-            ) from exc
-        _model = SentenceTransformer(model_name)
-        _model_name = model_name
+    with _MODEL_LOCK:
+        if _model is None or _model_name != model_name:
+            try:
+                from sentence_transformers import SentenceTransformer
+            except ImportError as exc:  # pragma: no cover - environment dependent
+                raise RuntimeError(
+                    "sentence-transformers is required for retrieval. "
+                    "Install it with `py -m pip install sentence-transformers`."
+                ) from exc
+            _model = SentenceTransformer(model_name)
+            _model_name = model_name
     return [float(value) for value in _model.encode([text])[0]]
 
 
@@ -82,17 +92,34 @@ def _get_collection(cfg: Config) -> Any:
             f"Chroma directory not found: {persist_path}. Run `py -m src.cli index`."
         )
 
-    client = chromadb.PersistentClient(path=str(persist_path))
-    collection = client.get_collection(
-        name=cfg.vector_store.collection, embedding_function=None
+    cache_key = (
+        provider,
+        str(persist_path),
+        cfg.vector_store.collection,
+        cfg.embedding.model,
     )
-    stored_model = (collection.metadata or {}).get(MODEL_METADATA_KEY)
-    if stored_model != cfg.embedding.model:
-        raise RuntimeError(
-            f"Embedding model mismatch: index={stored_model!r}, "
-            f"config={cfg.embedding.model!r}. Re-run `embed` then `index`."
+    cached = _collection_cache.get(cache_key)
+    if cached is not None:
+        return cached[1]
+
+    with _COLLECTION_LOCK:
+        cached = _collection_cache.get(cache_key)
+        if cached is not None:
+            return cached[1]
+
+        client = chromadb.PersistentClient(path=str(persist_path))
+        collection = client.get_collection(
+            name=cfg.vector_store.collection, embedding_function=None
         )
-    return collection
+        stored_model = (collection.metadata or {}).get(MODEL_METADATA_KEY)
+        if stored_model != cfg.embedding.model:
+            raise RuntimeError(
+                f"Embedding model mismatch: index={stored_model!r}, "
+                f"config={cfg.embedding.model!r}. Re-run `embed` then `index`."
+            )
+        # Keep the client alive for as long as the cached collection is used.
+        _collection_cache[cache_key] = (client, collection)
+        return collection
 
 
 def _query_id(question: str) -> str:

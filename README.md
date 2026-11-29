@@ -14,6 +14,24 @@ Run the command from the project root. If `streamlit` is on your PATH, `streamli
 
 Factual examples need `GROQ_API_KEY` in `.env`. Refusals, empty retrievals, and the disclaimer work without a key.
 
+## Deploy to Render
+
+`data/chroma/` is gitignored, so rebuild it from the committed chunks and embeddings during the build. No source pages are fetched.
+
+**Build command**
+
+```text
+python -m pip install -r requirements.txt && python -m src.cli embed && python -m src.cli index
+```
+
+**Start command**
+
+```text
+streamlit run src/ui/app.py --server.port=$PORT --server.address=0.0.0.0 --server.headless=true
+```
+
+Set `GROQ_API_KEY` and `LLM_MODEL` in the Render dashboard; the gitignored `.env` is intentionally not pushed.
+
 ## Source list and fetch failures
 
 Sources are listed in `sources.csv`. Fetch status is recorded in `data/manifest.json`.
