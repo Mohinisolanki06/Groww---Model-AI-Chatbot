@@ -30,7 +30,9 @@ python -m pip install -r requirements.txt && python -m src.cli embed && python -
 streamlit run src/ui/app.py --server.port=$PORT --server.address=0.0.0.0 --server.headless=true
 ```
 
-Set `GROQ_API_KEY` and `LLM_MODEL` in the Render dashboard; the gitignored `.env` is intentionally not pushed.
+Set `GROQ_API_KEY` and `LLM_MODEL` in the Render dashboard; the gitignored `.env` is intentionally not pushed. `render.yaml` contains the same build/start settings as a Render Blueprint. If the service was created manually, paste the commands above into its Build and Start settings.
+
+Without `GROQ_API_KEY`, the UI still shows refusals and the disclaimer, but fact questions show a clear missing-key message. Without the build step, `data/chroma/` is absent and fact questions show a rebuild/index error.
 
 ## Source list and fetch failures
 
