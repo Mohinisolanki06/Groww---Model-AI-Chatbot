@@ -2,6 +2,7 @@
 .streamlit/secrets.toml
 .tmp_pkgs/
 data/chroma/
+data/fastembed_cache/
 __pycache__/
 *.py[cod]
 .venv/

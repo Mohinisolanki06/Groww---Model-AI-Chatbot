@@ -16,7 +16,7 @@ Factual examples need `GROQ_API_KEY` in `.env`. Refusals, empty retrievals, and 
 
 ## Deploy to Render
 
-`data/chroma/` is gitignored, so rebuild it from the committed chunks and embeddings during the build. No source pages are fetched.
+`data/chroma/` is gitignored, so rebuild it from the committed chunks and embeddings during the build. No source pages are fetched. Embeddings use the configured `sentence-transformers/all-MiniLM-L6-v2` model through FastEmbed/ONNX, which keeps memory low enough for Render's free tier; sentence-transformers remains as a fallback. `.python-version` pins Python 3.11.9 so ONNX wheels are available.
 
 **Build command**
 

@@ -107,6 +107,10 @@ def load_config(path: Path | None = None) -> Config:
     # needs the public MiniLM weights, so keep that advisory out of the console.
     # A user-supplied value in .env or the environment still wins.
     os.environ.setdefault("HF_HUB_VERBOSITY", "error")
+    os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")
+    # Keep the ONNX model inside the app directory so a model downloaded during
+    # the build is still available to the runtime process on hosted platforms.
+    os.environ.setdefault("FASTEMBED_CACHE_PATH", str(ROOT / "data" / "fastembed_cache"))
 
     config_path = path or ROOT / "config.yaml"
     if not config_path.is_file():

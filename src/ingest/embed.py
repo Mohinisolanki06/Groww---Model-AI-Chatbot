@@ -66,20 +66,10 @@ def run_embed(config: Config | None = None) -> EmbedSummary:
     if len(set(chunk_ids)) != len(chunk_ids):
         raise ValueError("Duplicate chunk_id values found; re-run the chunk phase.")
 
-    try:
-        from sentence_transformers import SentenceTransformer
-    except ImportError as exc:  # pragma: no cover - environment dependent
-        raise RuntimeError(
-            "sentence-transformers is required for Phase 3. "
-            "Install it with `py -m pip install sentence-transformers`."
-        ) from exc
+    from src.embedding import embed_texts
 
-    model = SentenceTransformer(model_name)
-    vectors = model.encode(
-        [str(chunk.get("text", "")) for chunk in chunks],
-        batch_size=32,
-        show_progress_bar=False,
-        convert_to_numpy=True,
+    vectors = embed_texts(
+        [str(chunk.get("text", "")) for chunk in chunks], model_name
     )
 
     first_dimension = len(vectors[0])

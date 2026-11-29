@@ -12,12 +12,10 @@ from typing import Any, Mapping
 
 from src.config import Config, load_config, project_root
 from src.corpus import citation_url, publisher_precedence
+from src.embedding import embed_one
 from src.ingest.load import read_sources
 
 MODEL_METADATA_KEY = "embedding_model"
-_model: Any = None
-_model_name: str | None = None
-_MODEL_LOCK = threading.Lock()
 
 # Chroma's embedded client shares a process-wide system. Creating two
 # PersistentClients at once can expose a half-initialised RustBindingsAPI
@@ -52,23 +50,6 @@ class RetrievalResult:
     refusal_reason: str | None
     empty: bool
     record_path: Path
-
-
-def _embed(text: str, model_name: str) -> list[float]:
-    """Load the configured embedding model once per process."""
-    global _model, _model_name
-    with _MODEL_LOCK:
-        if _model is None or _model_name != model_name:
-            try:
-                from sentence_transformers import SentenceTransformer
-            except ImportError as exc:  # pragma: no cover - environment dependent
-                raise RuntimeError(
-                    "sentence-transformers is required for retrieval. "
-                    "Install it with `py -m pip install sentence-transformers`."
-                ) from exc
-            _model = SentenceTransformer(model_name)
-            _model_name = model_name
-    return [float(value) for value in _model.encode([text])[0]]
 
 
 def _get_collection(cfg: Config) -> Any:
@@ -222,7 +203,7 @@ def retrieve(
     cfg = config or load_config()
     root = cfg.root or project_root()
     collection = _get_collection(cfg)
-    query_embedding = _embed(question, cfg.embedding.model)
+    query_embedding = embed_one(question, cfg.embedding.model)
 
     kwargs: dict[str, Any] = {
         "query_embeddings": [query_embedding],
