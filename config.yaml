@@ -15,4 +15,5 @@ chunking:
 llm:
   provider: groq
   model_env: LLM_MODEL
+  default_model: qwen/qwen3.8-27b
   temperature: 0.1

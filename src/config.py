@@ -51,12 +51,17 @@ class ChunkingConfig:
 class LLMConfig:
     provider: str
     model_env: str
+    default_model: str
     temperature: float
 
     @property
     def model(self) -> str:
-        """Return the model id from the env var named in config.yaml."""
-        value = os.environ.get(self.model_env, "").strip()
+        """Return the model id from the env var named in config.yaml.
+
+        ``default_model`` is only a fallback for hosted deployments that do not
+        apply the blueprint's environment variables; an explicit env value wins.
+        """
+        value = os.environ.get(self.model_env, "").strip() or self.default_model.strip()
         if not value:
             raise ConfigError(
                 f"Missing LLM model id. Set {self.model_env} in .env "
@@ -167,6 +172,7 @@ def load_config(path: Path | None = None) -> Config:
         llm=LLMConfig(
             provider=str(raw["llm"]["provider"]),
             model_env=str(raw["llm"]["model_env"]),
+            default_model=str(raw["llm"].get("default_model", "")),
             temperature=temperature,
         ),
         root=ROOT,
